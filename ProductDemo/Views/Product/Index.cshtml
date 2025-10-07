@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Product Index";
+}
+
+<h2>Product Index</h2>
+
+<ul>
+    <li><a asp-action="DisplayAllProducts">Display All Products</a></li>
+    <li>
+        Display Product By Id:
+        <form method="get" asp-action="DisplayProductById" style="display:inline;">
+            <input type="number" name="id" required />
+            <button type="submit">Show</button>
+        </form>
+    </li>
+    <li><a asp-action="AddNewProduct">Add New Product</a></li>
+    <li>
+        Update Product Price:
+        <form method="get" asp-action="UpdateProductPrice" style="display:inline;">
+            <input type="number" name="id" required />
+            <button type="submit">Update</button>
+        </form>
+    </li>
+    <li>
+        Delete Product:
+        <form method="get" asp-action="DeleteProduct" style="display:inline;">
+            <input type="number" name="id" required />
+            <button type="submit">Delete</button>
+        </form>
+    </li>
+</ul>

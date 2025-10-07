@@ -1,0 +1,16 @@
+﻿@model ProductDemo.Models.Product
+
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<h2>Product Details</h2>
+
+<div>
+    <p><bold>Id:</bold> @Model.Id</p>
+    <p><bold>Name:</bold> @Model.Name</p>
+    <p><bold>Price:</bold> @Model.Price</p>
+</div>
+
+<a asp-action="Index">Back to Index</a> 
+
